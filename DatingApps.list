@@ -1,0 +1,26 @@
+# DatingApps - Tinder / Grindr / Bumble / Scruff / Jack'd
+# App-owned API, chat, presence, captcha and media domains only.
+# Shared third-party domains (push, maps, login, GIF, analytics, generic CDN) are excluded on purpose.
+
+# Tinder
+DOMAIN-SUFFIX,gotinder.com
+DOMAIN-SUFFIX,tindersparks.com
+
+# Grindr
+DOMAIN-SUFFIX,grindr.mobi
+DOMAIN,chat.grindr.com
+DOMAIN,presence.grindr.com
+DOMAIN,cdns.grindr.com
+DOMAIN,captcha-prod.grindr.com
+
+# Bumble
+DOMAIN-SUFFIX,bapi.bumble.com
+DOMAIN-SUFFIX,bumbcdn.com
+DOMAIN,auth.cloud.bumble.com
+DOMAIN,api.cloud.bumble.com
+
+# Scruff
+DOMAIN-SUFFIX,scruffapp.com
+
+# Jack'd
+DOMAIN-SUFFIX,jackdapp.com
