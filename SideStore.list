@@ -1,0 +1,34 @@
+# SideStore - Anisette services
+# Source: https://servers.sidestore.io/servers.json (checked 2026-12-09)
+# Exact anisette server hosts only, so whichever server is selected in
+# SideStore / siboot is routed the same way. No broad suffixes for
+# shared hosting domains (e.g. fly.dev, dpdns.org).
+
+# Server list refresh
+DOMAIN,servers.sidestore.io
+
+# Official SideStore anisette servers
+DOMAIN,ani.sidestore.io
+DOMAIN,ani.sidestore.app
+DOMAIN,ani.sidestore.zip
+DOMAIN,ani.846969.xyz
+DOMAIN,new.ani.sidestore.io
+DOMAIN,win.ani.sidestore.io
+
+# Community anisette servers from servers.json
+DOMAIN,mac-ani.jkcoxson.com
+DOMAIN,ani.jkcoxson.com
+DOMAIN,ani.npeg.us
+IP-CIDR,5.249.163.88/32
+DOMAIN,anisette.wedotstud.io
+DOMAIN,ani.xu30.top
+DOMAIN,ani.owoellen.rocks
+DOMAIN,ani.idevicehacked.com
+DOMAIN,ani.neoarz.com
+DOMAIN,ani3server.fly.dev
+DOMAIN,ani.jaydenha.uk
+DOMAIN,anisette.crystall1ne.dev
+DOMAIN,omni.ethxn.xyz
+DOMAIN,ani.sjwon0368.dpdns.org
+DOMAIN,ani.uwucloud.fun
+DOMAIN,anisette.lillq.me
