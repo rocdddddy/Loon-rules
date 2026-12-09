@@ -1,21 +1,28 @@
-# SideStore - Anisette services
-# Source: https://servers.sidestore.io/servers.json (checked 2026-12-09)
-# Exact anisette server hosts only, so whichever server is selected in
-# SideStore / siboot is routed the same way. No broad suffixes for
-# shared hosting domains (e.g. fly.dev, dpdns.org).
+# SideStore - app services + Anisette services
+# Sources: SideStore AppConstants.swift and
+# https://servers.sidestore.io/servers.json (checked 2026-12-09)
+# SideStore-owned / SideStore-specific hosts only. Generic shared
+# services the app also touches (github.com, apple.com / gsa.apple.com /
+# developerservices2.apple.com, discord.gg, third-party source hosts)
+# are excluded on purpose so unrelated traffic is not routed here.
+# Local SideJIT / loopback hosts live in SideStoreDirect.list (DIRECT).
 
-# Server list refresh
-DOMAIN,servers.sidestore.io
+# SideStore app itself: official source (sidestore.io/apps-v2.json),
+# default-sources list, legacy apps.sidestore.io, community source,
+# docs, anisette server list and official anisette servers are all
+# under this SideStore-owned suffix.
+DOMAIN-SUFFIX,sidestore.io
 
-# Official SideStore anisette servers
-DOMAIN,ani.sidestore.io
+# Official anisette servers on alternate domains
 DOMAIN,ani.sidestore.app
 DOMAIN,ani.sidestore.zip
 DOMAIN,ani.846969.xyz
-DOMAIN,new.ani.sidestore.io
-DOMAIN,win.ani.sidestore.io
 
-# Community anisette servers from servers.json
+# On-device anisette ODA metadata (AppConstants defaultODAMetadataURL)
+DOMAIN,zzz.haus
+
+# Community anisette servers from servers.json (exact hosts only,
+# no broad suffixes for shared hosting domains like fly.dev)
 DOMAIN,mac-ani.jkcoxson.com
 DOMAIN,ani.jkcoxson.com
 DOMAIN,ani.npeg.us
