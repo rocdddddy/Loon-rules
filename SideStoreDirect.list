@@ -1,0 +1,12 @@
+# SideStore - local services, DIRECT only
+# Source: SideStore AppConstants.swift (checked 2026-12-09)
+# Reference this list with policy DIRECT, above the proxy rule sets.
+# These are LAN / loopback endpoints; sending them to a proxy breaks
+# SideJIT discovery and the LocalDevVPN loopback connection.
+
+# SideJITServer Bonjour endpoint (SideJIT.defaultServerURL)
+DOMAIN,sidejitserver._http._tcp.local
+
+# LocalDevVPN loopback gateway (Connection.defaultOverrideIP /
+# defaultRemoteServerIP)
+IP-CIDR,10.7.0.1/32
